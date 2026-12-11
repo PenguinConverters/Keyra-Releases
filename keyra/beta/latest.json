@@ -1,71 +1,71 @@
 {
-  "version": "3.5.2.1",
-  "releaseDate": "2026-12-10",
+  "version": "3.5.2.2",
+  "releaseDate": "2026-12-11",
   "releaseNotes": "Pre-release (beta). Promote to stable to publish to the stable channel.",
   "downloads": {
     "x64": {
-      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/Keyra-3.5.2.1-win-x64-Setup.msi",
-      "fileSizeBytes": 72462336,
-      "sha256": "686a2ce478683d4c295fbbf12a33a699239c03a4d3cebd8ae3cc2bd6406829f2"
+      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/Keyra-3.5.2.2-win-x64-Setup.msi",
+      "fileSizeBytes": 72470528,
+      "sha256": "3a90df45267d1cbdac717968ed362c4493b9c8be13b412d7298a1e22996a6e45"
     },
     "x86": {
-      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/Keyra-3.5.2.1-win-x86-Setup.msi",
-      "fileSizeBytes": 67411968,
-      "sha256": "56291d5dc3979b82df04a302c941dc52776c3243f8b9787d2bbc7d687ea6f42e"
+      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/Keyra-3.5.2.2-win-x86-Setup.msi",
+      "fileSizeBytes": 67407872,
+      "sha256": "cb644d99e8bbf549a0b790f34a0e116f7688f8602bb13911c742816c274fc6a4"
     },
     "linux-x64": {
-      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra-3.5.2.1-linux-x64.tar.gz",
-      "fileSizeBytes": 14103917,
-      "sha256": "59d74fad073c7819b7c049798f0b95afc82d71800609b76eeb68bd775b81863a",
+      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra-3.5.2.2-linux-x64.tar.gz",
+      "fileSizeBytes": 14103000,
+      "sha256": "18234d16c6a1fa303f17000faa055284f10f98cc2566c78a128be8c2bb5a68a1",
       "packages": {
         "tarball": {
-          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra-3.5.2.1-linux-x64.tar.gz",
-          "fileSizeBytes": 14103917,
-          "sha256": "59d74fad073c7819b7c049798f0b95afc82d71800609b76eeb68bd775b81863a"
+          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra-3.5.2.2-linux-x64.tar.gz",
+          "fileSizeBytes": 14103000,
+          "sha256": "18234d16c6a1fa303f17000faa055284f10f98cc2566c78a128be8c2bb5a68a1"
         },
         "deb": {
-          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra_3.5.2.1_amd64.deb",
-          "fileSizeBytes": 10950946,
-          "sha256": "77400bfec642201c4d17a84081d2e7a62e44f4c8e0fd36caaf0747510b12438b"
+          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra_3.5.2.2_amd64.deb",
+          "fileSizeBytes": 10938044,
+          "sha256": "55d6df3831739e02f437b686b5179333d6c18eeace46a66d8f2e41d67bcfdfd5"
         },
         "rpm": {
-          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra-3.5.2.1-1.x86_64.rpm",
-          "fileSizeBytes": 14025618,
-          "sha256": "12e877769ddd04b1a73c9b31792f8f83693424ee8d3f9a034e1c374ae4baf05c"
+          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra-3.5.2.2-1.x86_64.rpm",
+          "fileSizeBytes": 14025451,
+          "sha256": "d616944bfb85af1440151e4065950b872f732e1cc4d3e055c5eab86c78860bcf"
         }
       }
     },
     "osx-arm64": {
-      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra-3.5.2.1-osx-universal.dmg",
-      "fileSizeBytes": 30894600,
-      "sha256": "7d04eea6b12d69ee08441a1cc06081da3dccbfea11be8901e2ede16e277e7958",
+      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra-3.5.2.2-osx-universal.dmg",
+      "fileSizeBytes": 30894726,
+      "sha256": "eceb54d25215a1433e55cfd73fe5e723b3b1cd8f234db7a75f2958fb0a6ddb44",
       "packages": {
         "dmg": {
-          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra-3.5.2.1-osx-universal.dmg",
-          "fileSizeBytes": 30894600,
-          "sha256": "7d04eea6b12d69ee08441a1cc06081da3dccbfea11be8901e2ede16e277e7958"
+          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra-3.5.2.2-osx-universal.dmg",
+          "fileSizeBytes": 30894726,
+          "sha256": "eceb54d25215a1433e55cfd73fe5e723b3b1cd8f234db7a75f2958fb0a6ddb44"
         },
         "app": {
-          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra-3.5.2.1-osx-universal.zip",
-          "fileSizeBytes": 28084793,
-          "sha256": "a22055e2f9173156c3e89c638104967add2c4d926a0d7c9b5948397b8bd73de8"
+          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra-3.5.2.2-osx-universal.zip",
+          "fileSizeBytes": 28084774,
+          "sha256": "f755d2a66dc50dd141ea39ac8cb8b0e68bb713d3004e46af8b04028eb5823c86"
         }
       }
     },
     "osx-x64": {
-      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra-3.5.2.1-osx-universal.dmg",
-      "fileSizeBytes": 30894600,
-      "sha256": "7d04eea6b12d69ee08441a1cc06081da3dccbfea11be8901e2ede16e277e7958",
+      "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra-3.5.2.2-osx-universal.dmg",
+      "fileSizeBytes": 30894726,
+      "sha256": "eceb54d25215a1433e55cfd73fe5e723b3b1cd8f234db7a75f2958fb0a6ddb44",
       "packages": {
         "dmg": {
-          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra-3.5.2.1-osx-universal.dmg",
-          "fileSizeBytes": 30894600,
-          "sha256": "7d04eea6b12d69ee08441a1cc06081da3dccbfea11be8901e2ede16e277e7958"
+          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra-3.5.2.2-osx-universal.dmg",
+          "fileSizeBytes": 30894726,
+          "sha256": "eceb54d25215a1433e55cfd73fe5e723b3b1cd8f234db7a75f2958fb0a6ddb44"
         },
         "app": {
-          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.1/keyra-3.5.2.1-osx-universal.zip",
-          "fileSizeBytes": 28084793,
-          "sha256": "a22055e2f9173156c3e89c638104967add2c4d926a0d7c9b5948397b8bd73de8"
+          "downloadUrl": "https://updates.penguinconverters.ch/keyra/releases/3.5.2.2/keyra-3.5.2.2-osx-universal.zip",
+          "fileSizeBytes": 28084774,
+          "sha256": "f755d2a66dc50dd141ea39ac8cb8b0e68bb713d3004e46af8b04028eb5823c86"
         }
       }
     }
